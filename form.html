@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete HTML Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px;
+            background: #f3f6fb;
+            color: #832222;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 28px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(28, 47, 77, 0.1);
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #1a51aa;
+        }
+
+        .academy-title {
+            text-align: center;
+            color: rgba(147, 31, 31, 0.716);
+        }
+
+        fieldset {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+        }
+
+        legend {
+            padding: 0 8px;
+            color: #174ea6;
+            font-weight: bold;
+        }
+
+        .field {
+            margin-bottom: 16px;
+        }
+
+        .field:last-child {
+            margin-bottom: 0;
+        }
+
+        label,
+        .group-label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #aeb9c9;
+            border-radius: 5px;
+            font: inherit;
+        }
+
+        input[type="color"] {
+            width: 52px;
+            height: 38px;
+            padding: 3px;
+            border: 1px solid #aeb9c9;
+            border-radius: 5px;
+            vertical-align: middle;
+        }
+
+        input[type="range"] {
+            vertical-align: middle;
+        }
+
+        textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        .choice {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin: 4px 16px 4px 0;
+            font-weight: normal;
+        }
+
+        .hint {
+            margin: 6px 0 0;
+            color: #596579;
+            font-size: 0.9rem;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        button {
+            padding: 11px 18px;
+            border: 0;
+            border-radius: 5px;
+            background: #174ea6;
+            color: #fff;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background: #596579;
+        }
+
+        button:hover {
+            filter: brightness(0.9);
+        }
+
+        footer {
+            margin-top: 28px;
+            padding-top: 18px;
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 6px 0;
+        }
+
+        footer a {
+            display: inline-block;
+            margin-top: 8px;
+            color: #174ea6;
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 12px;
+            }
+
+            main {
+                padding: 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main id="home">
+        <h1 class="academy-title">KIRAN ACADEMY</h1>
+        <h1>HTML Form Elements</h1>
+        <p>Explore common form controls by filling out this sample registration form.</p>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Personal information</legend>
+
+                <div class="field">
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="fullName" placeholder="Your name" autocomplete="name" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" minlength="8" autocomplete="new-password" required>
+                    <p class="hint">Use at least 8 characters.</p>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+91 123 456 7890" autocomplete="tel">
+                </div>
+
+                <div class="field">
+                    <label for="website">Website</label>
+                    <input type="url" id="website" name="website" placeholder="https://example.com">
+                </div>
+
+                <div class="field">
+                    <label for="search">Search</label>
+                    <input type="search" id="search" name="search" placeholder="Search courses">
+                </div>
+
+                <div class="field">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="13" max="120" step="1">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+
+                <div class="field">
+                    <span class="group-label">Preferred contact method</span>
+                    <label class="choice" for="contact-email">
+                        <input type="radio" id="contact-email" name="contactMethod" value="email" checked>
+                        Email
+                    </label>
+                    <label class="choice" for="contact-phone">
+                        <input type="radio" id="contact-phone" name="contactMethod" value="phone">
+                        Phone
+                    </label>
+                </div>
+
+                <div class="field">
+                    <span class="group-label">Topics of interest</span>
+                    <label class="choice" for="html">
+                        <input type="checkbox" id="html" name="topics" value="html">
+                        HTML
+                    </label>
+                    <label class="choice" for="css">
+                        <input type="checkbox" id="css" name="topics" value="css">
+                        CSS
+                    </label>
+                    <label class="choice" for="javascript">
+                        <input type="checkbox" id="javascript" name="topics" value="javascript">
+                        JavaScript
+                    </label>
+                </div>
+
+                <div class="field">
+                    <label for="course">Choose a course</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select a course</option>
+                        <optgroup label="Web development">
+                            <option value="html-css">HTML and CSS</option>
+                            <option value="javascript">JavaScript</option>
+                        </optgroup>
+                        <optgroup label="Programming">
+                            <option value="python">Python</option>
+                            <option value="java">Java</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city" list="cities" placeholder="Start typing a city">
+                    <datalist id="cities">
+                        <option value="New York">
+                        <option value="London">
+                        <option value="Tokyo">
+                    </datalist>
+                </div>
+
+                <div class="field">
+                    <label for="birth-date">Date of birth</label>
+                    <input type="date" id="birth-date" name="birthDate">
+                </div>
+
+                <div class="field">
+                    <label for="appointment-time">Preferred time</label>
+                    <input type="time" id="appointment-time" name="appointmentTime">
+                </div>
+
+                <div class="field">
+                    <label for="meeting">Meeting date and time</label>
+                    <input type="datetime-local" id="meeting" name="meeting">
+                </div>
+
+                <div class="field">
+                    <label for="start-month">Start month</label>
+                    <input type="month" id="start-month" name="startMonth">
+                </div>
+
+                <div class="field">
+                    <label for="available-week">Available week</label>
+                    <input type="week" id="available-week" name="availableWeek">
+                </div>
+
+                <div class="field">
+                    <label for="favorite-color">Favorite color</label>
+                    <input type="color" id="favorite-color" name="favoriteColor" value="#174ea6">
+                </div>
+
+                <div class="field">
+                    <label for="confidence">Confidence level</label>
+                    <input type="range" id="confidence" name="confidence" min="0" max="10" value="5">
+                    <output for="confidence">0–10</output>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>More details</legend>
+
+                <div class="field">
+                    <label for="photo">Upload a profile photo</label>
+                    <input type="file" id="photo" name="photo" accept="image/*">
+                </div>
+
+                <div class="field">
+                    <label for="message">About you</label>
+                    <textarea id="message" name="message" maxlength="500" placeholder="Write a short introduction"></textarea>
+                </div>
+
+                <div class="field">
+                    <label class="choice" for="terms">
+                        <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                        I agree to the terms and conditions
+                    </label>
+                </div>
+            </fieldset>
+
+            <input type="hidden" name="formType" value="registration">
+
+            <div class="buttons">
+                <button type="submit">Submit form</button>
+                <button type="reset">Reset form</button>
+                <button type="button" onclick="alert('This is a regular button.')">Regular button</button>
+            </div>
+        </form>
+
+        <footer>
+            <p>Copyright &copy; 2026 Kiran Academy</p>
+            <p>All Rights Reserved.</p>
+            <a href="#home">Back to Top</a>
+        </footer>
+    </main>
+    
+</body>
+</html>
