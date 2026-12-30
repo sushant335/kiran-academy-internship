@@ -294,7 +294,7 @@
                 <div class="field">
                     <label for="confidence">Confidence level</label>
                     <input type="range" id="confidence" name="confidence" min="0" max="10" value="5">
-                    <output for="confidence">0–10</output>
+                    <output id="confidence-value" for="confidence">5</output>
                 </div>
             </fieldset>
 
@@ -327,6 +327,20 @@
                 <button type="button" onclick="alert('This is a regular button.')">Regular button</button>
             </div>
         </form>
+
+        <script>
+            const confidence = document.getElementById("confidence");
+            const confidenceValue = document.getElementById("confidence-value");
+
+            function updateConfidenceValue() {
+                confidenceValue.textContent = confidence.value;
+            }
+
+            confidence.addEventListener("input", updateConfidenceValue);
+            confidence.form.addEventListener("reset", () => {
+                confidenceValue.textContent = confidence.defaultValue;
+            });
+        </script>
 
         <footer>
             <p>Copyright &copy; 2026 Kiran Academy</p>
