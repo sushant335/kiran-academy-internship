@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-labelledby="title description">
+  <title id="title">Learning web development</title>
+  <desc id="description">A learner working at a laptop beside books and a plant.</desc>
+  <rect width="620" height="300" rx="18" fill="#e2efeb"/>
+  <circle cx="470" cy="73" r="37" fill="#f3c779"/>
+  <path d="M0 235c100-40 183-7 282 2s228-41 338-7v70H0z" fill="#b9d9cf"/>
+  <rect x="352" y="106" width="164" height="104" rx="8" fill="#14515a"/>
+  <rect x="363" y="117" width="142" height="80" rx="3" fill="#fff"/>
+  <path d="M342 212h184l-17 13H359z" fill="#123d43"/>
+  <rect x="377" y="133" width="69" height="7" rx="3" fill="#71b7a0"/>
+  <rect x="377" y="149" width="111" height="6" rx="3" fill="#c3d9d3"/>
+  <rect x="377" y="164" width="91" height="6" rx="3" fill="#c3d9d3"/>
+  <path d="M183 231c4-48 21-70 54-70 33 0 51 24 54 70" fill="#e59c73"/>
+  <path d="M206 170c3-29 18-46 43-46 21 0 36 15 37 40-12-8-20-17-24-26-12 17-28 27-56 32" fill="#254751"/>
+  <circle cx="237" cy="153" r="4" fill="#203238"/>
+  <path d="M215 228l-35 22h122l-25-23" fill="#f3c779"/>
+  <path d="M218 181l-34 34 31 16 24-23" fill="#d77d59"/>
+  <path d="M245 207l27 21 33-38" fill="none" stroke="#d77d59" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="42" y="196" width="92" height="41" rx="4" fill="#f3c779"/>
+  <rect x="51" y="181" width="74" height="16" rx="3" fill="#e59c73"/>
+  <path d="M80 179c-6-38 4-64 25-76-3 27-7 51-25 76zm4 0c7-41 27-55 48-57-11 24-26 44-48 57z" fill="#4d977f"/>
+</svg>

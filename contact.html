@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Kiran Academy</title>
+    <style>
+        body {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 28px;
+            background: #fff;
+            color: #203238;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+        }
+
+        h1 {
+            color: #14515a;
+        }
+
+        .field {
+            margin: 16px 0;
+        }
+
+        label,
+        .group-label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        select,
+        textarea {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #9db4b1;
+            border-radius: 4px;
+            font: inherit;
+        }
+
+        textarea {
+            min-height: 110px;
+        }
+
+        .choice {
+            display: inline-block;
+            margin: 4px 14px 4px 0;
+            font-weight: normal;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 16px;
+            border: 0;
+            border-radius: 4px;
+            background: #14515a;
+            color: white;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background: #647779;
+        }
+    </style>
+</head>
+<body>
+    <h1>Contact Kiran Academy</h1>
+    <p>Send us a message and tell us what you would like to learn.</p>
+
+    <form action="#" method="get">
+        <div class="field">
+            <label for="full-name">Full name</label>
+            <input type="text" id="full-name" name="fullName" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" min="13" max="120">
+        </div>
+
+        <div class="field">
+            <span class="group-label">Preferred way to contact you</span>
+            <label class="choice" for="contact-email">
+                <input type="radio" id="contact-email" name="contactMethod" value="email" checked>
+                Email
+            </label>
+            <label class="choice" for="contact-phone">
+                <input type="radio" id="contact-phone" name="contactMethod" value="phone">
+                Phone
+            </label>
+        </div>
+
+        <div class="field">
+            <span class="group-label">Topics of interest</span>
+            <label class="choice" for="html">
+                <input type="checkbox" id="html" name="topics" value="html">
+                HTML
+            </label>
+            <label class="choice" for="web-design">
+                <input type="checkbox" id="web-design" name="topics" value="web-design">
+                Web design
+            </label>
+        </div>
+
+        <div class="field">
+            <label for="course">Course you are interested in</label>
+            <select id="course" name="course" required>
+                <option value="">Choose a course</option>
+                <option value="html">HTML basics</option>
+                <option value="web-design">Web design</option>
+                <option value="programming">Programming basics</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</body>
+</html>

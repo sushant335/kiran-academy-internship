@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiran Academy | Learn and Grow</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f3f7f6;
+            color: #203238;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 22px 6%;
+            background: #123d43;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.7rem;
+        }
+
+        header p {
+            margin: 6px 0 0;
+            color: #c9e6df;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 14px 6%;
+            background: #e2efeb;
+        }
+
+        nav a {
+            padding: 10px 16px;
+            border-radius: 5px;
+            background: white;
+            color: #123d43;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            background: #c5e1d8;
+        }
+
+        main {
+            padding: 22px 6%;
+        }
+
+        iframe {
+            display: block;
+            width: 100%;
+            min-height: 570px;
+            border: 1px solid #c8d8d4;
+            border-radius: 8px;
+            background: white;
+        }
+
+        footer {
+            padding: 20px 6%;
+            background: #123d43;
+            color: white;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin: 12px 0;
+        }
+
+        .social-links img {
+            display: block;
+            width: 36px;
+            height: 36px;
+        }
+
+        footer p {
+            margin: 8px 0 0;
+            color: #c9e6df;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kiran Academy</h1>
+        <p>Practical learning for a brighter future</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="home.html" target="content_frame">Home</a>
+        <a href="details.html" target="content_frame">Course details</a>
+        <a href="contact.html" target="content_frame">Contact</a>
+    </nav>
+
+    <main>
+        <iframe src="home.html" name="content_frame" title="Website content"></iframe>
+    </main>
+
+    <footer>
+        <strong>Follow Kiran Academy</strong>
+        <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                <img src="facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                <img src="instagram.svg" alt="Instagram">
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                <img src="youtube.svg" alt="YouTube">
+            </a>
+        </div>
+        <p>&copy; 2026 Kiran Academy. All rights reserved.</p>
+    </footer>
+</body>
+</html>
